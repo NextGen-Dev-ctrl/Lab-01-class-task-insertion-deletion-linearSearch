@@ -4,22 +4,26 @@ using namespace std;
 const int CAPACITY = 10;
 
 // ---------- FUNCTIONS (above main) ----------
-void display(int arr[], int size) {
+void display(int arr[], int size)
+{
     for (int i = 0; i < size; i++)
         cout << arr[i] << " ";
     cout << "   (size = " << size << ")" << endl;
 }
 
-int linearSearch(int arr[], int size, int key) {
-    for (int i = 0; i < size; i++) {      // check box by box from index 0
+int linearSearch(int arr[], int size, int key)
+{
+    for (int i = 0; i < size; i++)
+    { // check box by box from index 0
         if (arr[i] == key)
-            return i;                     // found: return the index
+            return i; // found: return the index
     }
-    return -1;                            // not found
+    return -1; // not found
 }
 
 // ---------- MAIN ----------
-int main() {
+int main()
+{
     int arr[CAPACITY] = {10, 20, 30, 40, 50};
     int size = 5;
 
